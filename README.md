@@ -1,4 +1,4 @@
-# PC-Assistant # PC Assistant: ayudante de IA para problemas del ordenador
+# PC-Assistant # # PC Assistant: ayudante de IA para problemas del ordenador
 
 ## Resumen (Summary)
 
@@ -10,7 +10,7 @@ Casi todo el mundo ha tenido alguna vez un ordenador que va lento, que no se con
 
 El problema es que muchas personas no saben qué buscar ni qué pasos seguir. Buscan en internet, encuentran respuestas muy técnicas o contradictorias y acaban probando cosas al azar, lo que a veces empeora la situación. Por eso es importante tener ayuda clara y ordenada.
 
-Mi motivación personal es que estudio Sistemas Microinformáticos y Redes y quiero dedicarme a arreglar y mantener equipos. Familiares y amigos me preguntan muchas veces qué le pasa a su ordenador, y pensé que una herramienta de IA podría explicar las soluciones de forma sencilla y también ayudarme a aprender a mí.
+Mi motivación personal es que estudio Sistemas Microinformáticos y Redes y quiero dedicarme a arreglar y mantener equipos. Familiares y amigos me preguntan muchas veces qué le pasa a su ordenador, y pensé que una herramienta de IA podría ayudar a explicar las soluciones de forma sencilla, y también a aprender a mí.
 
 ## Cómo se utiliza (How is it used?)
 
@@ -28,7 +28,7 @@ Podrían usarlo:
 - Pequeños negocios sin servicio técnico.
 - Alumnos de informática que quieran practicar el diagnóstico de averías.
 
-Algunas situaciones serían el ordenador lento, la falta de conexión a internet, programas que se cierran solos, pantallas que no dan imagen o dispositivos USB que no se reconocen.
+Algunos ejemplos de situaciones son el ordenador lento, la falta de conexión a internet, programas que se cierran solos, pantallas que no dan imagen o dispositivos USB que no se reconocen.
 
 ## Fuentes de datos y técnicas de IA (Data sources and AI methods)
 
@@ -36,14 +36,14 @@ Este proyecto es solo una idea. No tengo ninguna base de datos propia ni una her
 
 **Datos necesarios**
 
-- Descripciones de problemas informáticos escritas por usuarios, con su causa y su solución.
+- Descripciones de problemas informáticos escritos por usuarios, con su causa y su solución.
 - Guías oficiales de ayuda de fabricantes y sistemas operativos.
 - Listas de mensajes de error y su significado.
 - Preguntas y respuestas de foros técnicos, usadas solo si su licencia lo permite.
 
 **De dónde podrían obtenerse**
 
-- Documentación oficial pública de fabricantes de equipos y de proyectos de software libre, respetando sus condiciones de uso.
+- Documentación oficial pública de Microsoft, de fabricantes de equipos y de proyectos de software libre, respetando sus condiciones de uso.
 - Casos reales aportados con permiso por técnicos o por el profesorado.
 - Casos creados por mí y revisados por un profesor o profesional.
 
@@ -52,17 +52,17 @@ Este proyecto es solo una idea. No tengo ninguna base de datos propia ni una her
 - **Procesamiento del lenguaje natural:** para entender lo que el usuario escribe con sus propias palabras.
 - **Clasificación:** para decidir a qué tipo de problema se parece el caso (red, rendimiento, hardware, software...).
 - **Modelos de lenguaje:** para redactar explicaciones claras paso a paso.
-- **Sistema basado en reglas:** para que los avisos de seguridad sean fijos y revisados por una persona, y no inventados por la IA.
+- **Sistema basado en reglas:** para que las respuestas sobre seguridad sean fijas y revisadas por una persona, y no inventadas por la IA.
 
 ## Desafíos (Challenges)
 
 - **Errores del diagnóstico:** muchos problemas se parecen entre sí y la IA podría proponer una causa equivocada.
 - **Falta de información:** la herramienta no puede ver el ordenador. Solo conoce lo que el usuario cuenta, y a veces lo cuenta mal o incompleto.
-- **Respuestas inventadas:** los modelos de lenguaje pueden dar instrucciones que suenan bien pero son falsas, así que habría que revisarlas.
+- **Respuestas inventadas:** los modelos de lenguaje pueden dar instrucciones que suenan bien pero son falsas, por lo que habría que revisarlas.
 - **Riesgo de seguridad:** un consejo equivocado podría borrar archivos o dejar el equipo desprotegido. Siempre se debería avisar de hacer una copia de seguridad antes.
 - **Privacidad:** el usuario no debería escribir contraseñas ni datos personales, y los datos que se recojan tendrían que tratarse con cuidado.
 - **Datos que cambian:** los sistemas y programas se actualizan, así que las soluciones pueden quedarse anticuadas.
-- **Lo que no podría solucionar:** averías físicas (componentes rotos), problemas que obligan a abrir el equipo o ataques graves de virus, que requieren un técnico.
+- **Lo que no puede solucionar:** averías físicas (componentes rotos), problemas que necesitan abrir el equipo o ataques graves de virus, que requieren un técnico.
 
 ## Qué sigue (What next?)
 
