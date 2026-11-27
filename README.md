@@ -1,6 +1,6 @@
 # PC-Assistant: ayudante de IA para problemas del ordenador
 
-## Summary
+"## Resumen"
 
 PC Assistant es una idea de asistente de IA que ayudaría a detectar problemas comunes del ordenador y explicaría cómo solucionarlos paso a paso, con lenguaje sencillo. Es solo una propuesta, no está programada. Construir un proyecto de curso de IA.
 
