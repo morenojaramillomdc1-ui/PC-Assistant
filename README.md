@@ -1,4 +1,4 @@
-# PC-Assistant # # PC Assistant: ayudante de IA para problemas del ordenador
+# PC-Assistant: ayudante de IA para problemas del ordenador
 
 ## Resumen (Summary)
 
